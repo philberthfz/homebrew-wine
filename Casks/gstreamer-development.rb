@@ -3,8 +3,8 @@
 # Modifications: Re-enabled by removing upstream Gatekeeper `disable!` directive.
 
 cask "gstreamer-development" do
-  version "1.28.9"
-  sha256 "54e27ccc9af096f7f12cff32b6111b7f1b867d968cb8888e80719ad46a97c777"
+  version "1.28.10"
+  sha256 "1ba986f922cf2c939b4cf43492f683cb787c4aa8ef52b43b6239c6f6dc5c6a40"
 
   url "https://gstreamer.freedesktop.org/data/pkg/osx/#{version}/gstreamer-1.0-devel-#{version}-universal.pkg"
   name "GStreamer development package"
